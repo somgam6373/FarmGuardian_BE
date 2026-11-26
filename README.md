@@ -83,3 +83,10 @@ python -m http.server 3000        # 페이지 (CORS가 3000을 허용한다)
 - `팜가디언_아키텍처.md`, `팜가디언_판정_규칙.md`, `팜가디언_역할분담_일정.md`, `팜가디언_PRD_수정_제안.md`
 - `날짜-주제-design.md`, `날짜-주제-plan.md`: 기능별 설계와 구현 계획
 - `farmguardian_backlog_BE.xlsx`, `farmguardian_backlog_FE.xlsx`: 작업 백로그
+
+## 기사
+
+ ‘파랑새 & 뭉즈’팀은 귀농인과 초보 농업인을 위한 농작물 방제 판단 지원 서비스 ‘팜가디언’을 개발해 기술력과 현장 활용 가능성을 인정받았다.
+
+출처 : 강원도민일보(https://www.kado.net) (https://www.kado.net/news/articleView.html?idxno=2086903)
+
